@@ -1,0 +1,411 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f9fd;
+    color: #17233e;
+}
+
+/* NAVBAR */
+
+header {
+    background: white;
+    padding: 18px 7%;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.04);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo-icon {
+    background: #5369e8;
+    color: white;
+    padding: 8px;
+    border-radius: 9px;
+    margin-right: 7px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #526078;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #5369e8;
+}
+
+.nav-btn, .primary-btn {
+    background: #5369e8;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* HERO SECTION */
+
+.hero {
+    padding: 90px 7%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    background: linear-gradient(120deg, #f7f9ff, #edf0ff);
+}
+
+.tagline {
+    color: #5369e8;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    color: #182747;
+}
+
+.hero h1 span, .section-heading h2 span,
+.about h2 span {
+    color: #5369e8;
+}
+
+.hero-content > p {
+    color: #68758c;
+    line-height: 1.8;
+    margin: 22px 0 30px;
+    max-width: 480px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.secondary-btn {
+    text-decoration: none;
+    color: #5369e8;
+    font-weight: 600;
+    padding: 13px 20px;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 45px;
+    margin-top: 55px;
+}
+
+.hero-stats h3 {
+    font-size: 25px;
+    color: #5369e8;
+}
+
+.hero-stats p {
+    color: #758098;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* HERO VISUAL */
+
+.visual-card {
+    background: #17233e;
+    border-radius: 18px;
+    padding: 20px;
+    color: white;
+    box-shadow: 0 25px 60px rgba(36,48,100,0.2);
+}
+
+.window-header {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    border-bottom: 1px solid #35435f;
+    padding-bottom: 17px;
+}
+
+.window-header span {
+    height: 9px;
+    width: 9px;
+    border-radius: 50%;
+    background: #7486ba;
+}
+
+.window-header p {
+    margin-left: auto;
+    color: #aab5d0;
+    font-size: 10px;
+}
+
+.system-content {
+    padding: 35px 20px;
+}
+
+.system-icon {
+    font-size: 42px;
+    color: #8291ff;
+}
+
+.system-content h2 {
+    margin-top: 15px;
+}
+
+.system-content > p {
+    color: #aab5d0;
+    margin: 10px 0 30px;
+    font-size: 13px;
+}
+
+.process {
+    margin: 25px 0;
+}
+
+.process span {
+    font-size: 13px;
+}
+
+.progress {
+    background: #34425e;
+    height: 7px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.progress div {
+    background: #7888ff;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.status {
+    color: #9ae8bd;
+    font-size: 11px;
+    margin-top: 30px;
+}
+
+.green-dot {
+    display: inline-block;
+    height: 8px;
+    width: 8px;
+    background: #55d995;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+/* COMMON SECTIONS */
+
+.section {
+    padding: 90px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading > span, .about > div > span {
+    color: #5369e8;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #758098;
+    line-height: 1.7;
+}
+
+/* MODULE CARDS */
+
+.module-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.module-card {
+    background: white;
+    padding: 30px;
+    border: 1px solid #e8ebf4;
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.module-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(55,75,140,0.1);
+}
+
+.module-icon {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.module-card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.module-card p {
+    color: #758098;
+    line-height: 1.7;
+    font-size: 14px;
+    min-height: 70px;
+}
+
+.module-card a, .learning-card a {
+    display: inline-block;
+    color: #5369e8;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* LEARNING MODES */
+
+.learning {
+    background: #edf0ff;
+}
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.learning-card {
+    background: white;
+    padding: 45px;
+    border-radius: 15px;
+}
+
+.learning-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.learning-card h2 {
+    margin-bottom: 15px;
+}
+
+.learning-card p {
+    color: #758098;
+    line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.about h2 {
+    font-size: 35px;
+    line-height: 1.4;
+    margin-top: 15px;
+}
+
+.about > p {
+    color: #758098;
+    line-height: 2;
+}
+
+/* FOOTER */
+
+footer {
+    background: #17233e;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer > p {
+    color: #aab5d0;
+    margin-top: 20px;
+}
+
+.copyright {
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .hero, .about {
+        grid-template-columns: 1fr;
+    }
+
+    .module-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-links {
+        display: none;
+    }
+
+    .module-grid, .learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 60px 6%;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+}
