@@ -1,249 +1,479 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OS Insight Lab | OS Simulator</title>
+    <title>OSsimulator | Learn Operating Systems</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
-    <header>
-        <nav class="navbar">
-            <div class="logo">
-                <span class="logo-icon">OS</span>
-                INSIGHT LAB
-            </div>
+<!-- NAVIGATION -->
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">OS</span>
+            OSsimulator
+        </a>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#modules">Modules</a></li>
-                <li><a href="#learning">Learning</a></li>
-                <li><a href="#about">About</a></li>
-            </ul>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#labs">Labs</a></li>
+            <li><a href="#learning">Learning Modes</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
 
-            <a href="#modules" class="nav-btn">Get Started ↗</a>
-        </nav>
-    </header>
+        <a href="#labs" class="nav-btn">Explore Labs ↗</a>
+    </nav>
+</header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
 
-        <div class="hero-content">
-            <div class="tagline">
-                ✦ LEARN • EXPLORE • SIMULATE
-            </div>
+<!-- HERO SECTION -->
+<section class="hero" id="home">
 
-            <h1>
-                Understand OS.<br>
-                <span>Experience It.</span>
-            </h1>
+    <div class="hero-content">
 
-            <p>
-                Explore the world of Operating Systems through
-                interactive simulations, visual animations and
-                practical learning experiences.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#modules" class="primary-btn">
-                    Explore Modules →
-                </a>
-
-                <a href="#learning" class="secondary-btn">
-                    Discover More
-                </a>
-            </div>
-
-            <div class="hero-stats">
-                <div>
-                    <h3>06+</h3>
-                    <p>Core Functions</p>
-                </div>
-
-                <div>
-                    <h3>02</h3>
-                    <p>Learning Modes</p>
-                </div>
-
-                <div>
-                    <h3>01</h3>
-                    <p>Interactive Lab</p>
-                </div>
-            </div>
+        <div class="tagline">
+            ✦ YOUR INTERACTIVE OPERATING SYSTEM LAB
         </div>
 
-        <div class="hero-visual">
-            <div class="visual-card">
-                <div class="window-header">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                    <p>OS SYSTEM / OVERVIEW</p>
-                </div>
-
-                <div class="system-content">
-                    <div class="system-icon">⚙</div>
-                    <h2>Operating System</h2>
-                    <p>System running successfully</p>
-
-                    <div class="process">
-                        <span>CPU Management</span>
-                        <div class="progress">
-                            <div style="width:85%"></div>
-                        </div>
-                    </div>
-
-                    <div class="process">
-                        <span>Memory Management</span>
-                        <div class="progress">
-                            <div style="width:65%"></div>
-                        </div>
-                    </div>
-
-                    <div class="process">
-                        <span>Process Management</span>
-                        <div class="progress">
-                            <div style="width:75%"></div>
-                        </div>
-                    </div>
-
-                    <div class="status">
-                        <span class="green-dot"></span>
-                        SYSTEM ACTIVE
-                    </div>
-                </div>
-            </div>
-        </div>
-
-    </section>
-
-    <!-- Modules Section -->
-    <section class="modules section" id="modules">
-
-        <div class="section-heading">
-            <span>EXPLORE THE SYSTEM</span>
-            <h2>Learn Through <span>Modules</span></h2>
-            <p>
-                Understand important Operating System concepts
-                through visual and interactive learning.
-            </p>
-        </div>
-
-        <div class="module-grid">
-
-            <div class="module-card">
-                <div class="module-icon">⚡</div>
-                <h3>CPU Scheduling</h3>
-                <p>Explore FCFS, SJF, Priority and Round Robin algorithms.</p>
-                <a href="#">Explore Module →</a>
-            </div>
-
-            <div class="module-card">
-                <div class="module-icon">⚙</div>
-                <h3>Process Management</h3>
-                <p>Understand process states, scheduling and transitions.</p>
-                <a href="#">Explore Module →</a>
-            </div>
-
-            <div class="module-card">
-                <div class="module-icon">▦</div>
-                <h3>Memory Management</h3>
-                <p>Explore memory allocation, paging and segmentation.</p>
-                <a href="#">Explore Module →</a>
-            </div>
-
-            <div class="module-card">
-                <div class="module-icon">📁</div>
-                <h3>File Management</h3>
-                <p>Learn file systems, directories and file operations.</p>
-                <a href="#">Explore Module →</a>
-            </div>
-
-            <div class="module-card">
-                <div class="module-icon">🔒</div>
-                <h3>Deadlock</h3>
-                <p>Understand deadlock conditions and prevention.</p>
-                <a href="#">Explore Module →</a>
-            </div>
-
-            <div class="module-card">
-                <div class="module-icon">🧠</div>
-                <h3>Memory Allocation</h3>
-                <p>Visualize First Fit, Best Fit and Worst Fit algorithms.</p>
-                <a href="#">Explore Module →</a>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Learning Section -->
-    <section class="learning section" id="learning">
-
-        <div class="section-heading">
-            <span>YOUR LEARNING EXPERIENCE</span>
-            <h2>Two Ways to <span>Explore</span></h2>
-            <p>Learn the concepts and then experience them in action.</p>
-        </div>
-
-        <div class="learning-grid">
-
-            <div class="learning-card theory">
-                <div class="learning-icon">📖</div>
-                <h2>Theory Mode</h2>
-                <p>
-                    Learn definitions, concepts, working principles
-                    and important Operating System topics.
-                </p>
-                <a href="#modules">Start Learning →</a>
-            </div>
-
-            <div class="learning-card practice">
-                <div class="learning-icon">💻</div>
-                <h2>Practice Mode</h2>
-                <p>
-                    Interact with simulations, experiment with
-                    algorithms and visualize system operations.
-                </p>
-                <a href="#modules">Start Practicing →</a>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about section" id="about">
-        <div>
-            <span>ABOUT OUR PROJECT</span>
-            <h2>Making Operating Systems <span>Easy to Understand.</span></h2>
-        </div>
+        <h1>
+            Don't Just Learn OS.<br>
+            <span>Experience It.</span>
+        </h1>
 
         <p>
-            OS Insight Lab is an interactive educational platform
-            designed to simplify Operating System concepts.
-            It combines theoretical explanations with practical
-            simulations to help students understand how an
-            Operating System works internally.
+            Discover how Operating Systems work behind the
+            scenes. Explore concepts, visualize processes and
+            experiment with interactive simulations.
         </p>
-    </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="logo">
-            <span class="logo-icon">OS</span>
-            INSIGHT LAB
+        <div class="hero-buttons">
+            <a href="#labs" class="primary-btn">
+                Explore Laboratories →
+            </a>
+
+            <a href="#learning" class="secondary-btn">
+                How It Works
+            </a>
         </div>
 
-        <p>Learn it. Visualize it. Experience it.</p>
-        <p class="copyright">
-            © 2026 OS Insight Lab | Educational Project
-        </p>
-    </footer>
+        <div class="hero-stats">
+            <div>
+                <h3>07</h3>
+                <p>Learning Labs</p>
+            </div>
 
-    <script src="script.js"></script>
+            <div>
+                <h3>02</h3>
+                <p>Learning Modes</p>
+            </div>
+
+            <div>
+                <h3>∞</h3>
+                <p>Ways to Explore</p>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- INNOVATIVE OS ARCHITECTURE -->
+    <div class="architecture">
+
+        <div class="architecture-heading">
+            <span class="live-dot"></span>
+            INSIDE THE OPERATING SYSTEM
+        </div>
+
+        <div class="arch-layer user-layer">
+            <span>01</span>
+            <div>
+                <strong>USER</strong>
+                <small>Interaction begins here</small>
+            </div>
+            <span class="layer-icon">👤</span>
+        </div>
+
+        <div class="connection">↓</div>
+
+        <div class="arch-layer app-layer">
+            <span>02</span>
+            <div>
+                <strong>APPLICATIONS</strong>
+                <small>Programs and software</small>
+            </div>
+            <span class="layer-icon">▦</span>
+        </div>
+
+        <div class="connection">↓</div>
+
+        <div class="arch-layer os-layer">
+            <span>03</span>
+            <div>
+                <strong>OPERATING SYSTEM</strong>
+                <small>Manages system resources</small>
+            </div>
+            <span class="layer-icon">⚙</span>
+        </div>
+
+        <div class="connection">↓</div>
+
+        <div class="arch-layer hardware-layer">
+            <span>04</span>
+            <div>
+                <strong>HARDWARE</strong>
+                <small>Physical computer components</small>
+            </div>
+            <span class="layer-icon">▣</span>
+        </div>
+
+        <div class="arch-footer">
+            <span>●</span> VISUALIZING SYSTEM ARCHITECTURE
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LABORATORIES -->
+<section class="labs section" id="labs">
+
+    <div class="section-heading">
+        <span>YOUR LEARNING DESTINATION</span>
+
+        <h2>Explore Our <span>Laboratories</span></h2>
+
+        <p>
+            Every concept has two ways to explore.
+            Choose your learning experience.
+        </p>
+    </div>
+
+
+    <div class="lab-grid">
+
+        <!-- OS COMPONENTS -->
+        <div class="lab-card featured">
+            <div class="card-top">
+                <span class="lab-number">LAB 01</span>
+                <span class="lab-icon">⚙</span>
+            </div>
+
+            <h3>OS Components</h3>
+
+            <p>
+                Explore the internal structure of an Operating
+                System and understand its major components.
+            </p>
+
+            <div class="topics">
+                <span>System Calls</span>
+                <span>Main Memory</span>
+                <span>Files</span>
+                <span>Processes</span>
+                <span>Secondary Storage</span>
+                <span>Types of OS</span>
+            </div>
+
+            <div class="explore-options">
+                <a href="modules/os-components/theory.html"
+                   class="theory-btn">📖 Theory Explorer</a>
+
+                <a href="modules/os-components/lab.html"
+                   class="lab-btn">⚡ Interactive Lab</a>
+            </div>
+        </div>
+
+
+        <!-- CPU SCHEDULING -->
+        <div class="lab-card">
+            <div class="card-top">
+                <span class="lab-number">LAB 02</span>
+                <span class="lab-icon">⚡</span>
+            </div>
+
+            <h3>CPU Scheduling</h3>
+
+            <p>
+                Understand how the CPU allocates time to
+                different processes using scheduling algorithms.
+            </p>
+
+            <div class="topics">
+                <span>FCFS</span>
+                <span>SJF</span>
+                <span>Priority</span>
+                <span>Round Robin</span>
+            </div>
+
+            <div class="explore-options">
+                <a href="modules/cpu-scheduling/theory.html"
+                   class="theory-btn">📖 Theory Explorer</a>
+
+                <a href="modules/cpu-scheduling/lab.html"
+                   class="lab-btn">⚡ Interactive Lab</a>
+            </div>
+        </div>
+
+
+        <!-- PROCESS MANAGEMENT -->
+        <div class="lab-card">
+            <div class="card-top">
+                <span class="lab-number">LAB 03</span>
+                <span class="lab-icon">🔄</span>
+            </div>
+
+            <h3>Process Management</h3>
+
+            <p>
+                Discover how processes are created, executed,
+                scheduled and terminated.
+            </p>
+
+            <div class="topics">
+                <span>Process States</span>
+                <span>PCB</span>
+                <span>Process Operations</span>
+            </div>
+
+            <div class="explore-options">
+                <a href="modules/process-management/theory.html"
+                   class="theory-btn">📖 Theory Explorer</a>
+
+                <a href="modules/process-management/lab.html"
+                   class="lab-btn">⚡ Interactive Lab</a>
+            </div>
+        </div>
+
+
+        <!-- MEMORY MANAGEMENT -->
+        <div class="lab-card">
+            <div class="card-top">
+                <span class="lab-number">LAB 04</span>
+                <span class="lab-icon">▦</span>
+            </div>
+
+            <h3>Memory Management</h3>
+
+            <p>
+                Learn how the Operating System manages
+                primary memory and allocates resources.
+            </p>
+
+            <div class="topics">
+                <span>Paging</span>
+                <span>Segmentation</span>
+                <span>Virtual Memory</span>
+            </div>
+
+            <div class="explore-options">
+                <a href="modules/memory-management/theory.html"
+                   class="theory-btn">📖 Theory Explorer</a>
+
+                <a href="modules/memory-management/lab.html"
+                   class="lab-btn">⚡ Interactive Lab</a>
+            </div>
+        </div>
+
+
+        <!-- FILE MANAGEMENT -->
+        <div class="lab-card">
+            <div class="card-top">
+                <span class="lab-number">LAB 05</span>
+                <span class="lab-icon">📁</span>
+            </div>
+
+            <h3>File Management</h3>
+
+            <p>
+                Explore how files are stored, organized
+                and accessed by an Operating System.
+            </p>
+
+            <div class="topics">
+                <span>File Systems</span>
+                <span>Directories</span>
+                <span>File Operations</span>
+            </div>
+
+            <div class="explore-options">
+                <a href="modules/file-management/theory.html"
+                   class="theory-btn">📖 Theory Explorer</a>
+
+                <a href="modules/file-management/lab.html"
+                   class="lab-btn">⚡ Interactive Lab</a>
+            </div>
+        </div>
+
+
+        <!-- DEADLOCK -->
+        <div class="lab-card">
+            <div class="card-top">
+                <span class="lab-number">LAB 06</span>
+                <span class="lab-icon">🔒</span>
+            </div>
+
+            <h3>Deadlock</h3>
+
+            <p>
+                Understand how processes compete for resources
+                and how deadlocks can be handled.
+            </p>
+
+            <div class="topics">
+                <span>Conditions</span>
+                <span>Prevention</span>
+                <span>Avoidance</span>
+            </div>
+
+            <div class="explore-options">
+                <a href="modules/deadlock/theory.html"
+                   class="theory-btn">📖 Theory Explorer</a>
+
+                <a href="modules/deadlock/lab.html"
+                   class="lab-btn">⚡ Interactive Lab</a>
+            </div>
+        </div>
+
+
+        <!-- MEMORY ALLOCATION -->
+        <div class="lab-card">
+            <div class="card-top">
+                <span class="lab-number">LAB 07</span>
+                <span class="lab-icon">🧠</span>
+            </div>
+
+            <h3>Memory Allocation</h3>
+
+            <p>
+                Experiment with different memory allocation
+                techniques and compare their performance.
+            </p>
+
+            <div class="topics">
+                <span>First Fit</span>
+                <span>Best Fit</span>
+                <span>Worst Fit</span>
+            </div>
+
+            <div class="explore-options">
+                <a href="modules/memory-allocation/theory.html"
+                   class="theory-btn">📖 Theory Explorer</a>
+
+                <a href="modules/memory-allocation/lab.html"
+                   class="lab-btn">⚡ Interactive Lab</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TWO LEARNING MODES -->
+<section class="learning section" id="learning">
+
+    <div class="section-heading">
+        <span>LEARN YOUR WAY</span>
+        <h2>One Concept. <span>Two Experiences.</span></h2>
+
+        <p>
+            Move beyond memorizing definitions.
+            Understand concepts and see them working.
+        </p>
+    </div>
+
+    <div class="learning-grid">
+
+        <div class="learning-card">
+            <div class="mode-icon">📖</div>
+            <span class="mode-label">01 / UNDERSTAND</span>
+
+            <h2>Theory Explorer</h2>
+
+            <p>
+                Build your conceptual foundation through
+                structured explanations and visual learning.
+            </p>
+
+            <ul>
+                <li>Simple explanations</li>
+                <li>Diagrams and flowcharts</li>
+                <li>Examples and applications</li>
+                <li>Important exam notes</li>
+            </ul>
+        </div>
+
+        <div class="learning-card interactive">
+            <div class="mode-icon">⚡</div>
+            <span class="mode-label">02 / EXPERIMENT</span>
+
+            <h2>Interactive Lab</h2>
+
+            <p>
+                Learn by doing. Change inputs, run simulations
+                and observe how the system responds.
+            </p>
+
+            <ul>
+                <li>Live animations</li>
+                <li>Student-controlled experiments</li>
+                <li>Visual representations</li>
+                <li>Instant results and feedback</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+
+    <div>
+        <span>ABOUT OSsimulator</span>
+
+        <h2>
+            Making Operating Systems
+            <span>Visible, Interactive and Simple.</span>
+        </h2>
+    </div>
+
+    <p>
+        OSsimulator is an educational platform designed
+        to help students understand Operating System
+        concepts through theoretical learning and
+        interactive simulations.
+
+        Our goal is to transform complex system operations
+        into visual and practical learning experiences.
+    </p>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <a href="#home" class="logo footer-logo">
+        <span class="logo-icon">OS</span>
+        OSsimulator
+    </a>
+
+    <p>Understand the system. Experience the process.</p>
+
+    <div class="footer-line"></div>
+
+    <p class="copyright">
+        © 2026 OSsimulator | Educational Project
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>

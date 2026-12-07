@@ -1,12 +1,26 @@
-
 document.addEventListener("DOMContentLoaded", function () {
 
-    console.log("Welcome to OS Insight Lab!");
+    console.log("Welcome to OSsimulator!");
 
-    const exploreButton = document.querySelector(".nav-btn");
+    // Smooth navigation
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
 
-    exploreButton.addEventListener("click", function () {
-        console.log("Exploring OS Modules...");
+        link.addEventListener("click", function(event) {
+
+            const target = document.querySelector(
+                this.getAttribute("href")
+            );
+
+            if (target) {
+                event.preventDefault();
+
+                target.scrollIntoView({
+                    behavior: "smooth"
+                });
+            }
+
+        });
+
     });
 
 });
