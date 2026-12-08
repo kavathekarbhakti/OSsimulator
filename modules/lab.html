@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OS Components | Interactive Lab</title>
+
+    <link rel="stylesheet" href="components.css">
+</head>
+
+<body data-mode="lab">
+
+    <!-- TOP NAVIGATION -->
+    <header class="topbar">
+        <div class="logo">
+            <span>OS</span> Simulator
+        </div>
+
+        <nav class="top-links">
+            <a href="../index.html" class="home-link">
+    Return to Home →
+</a>
+            <a href="theory.html">Theory Explorer</a>
+            <a href="lab.html" class="active">Interactive Lab</a>
+        </nav>
+    </header>
+
+
+    <!-- MAIN WORKSPACE -->
+    <div class="workspace">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-heading">
+                <span>LAB 01</span>
+                <h2>OS Components</h2>
+                <p>Explore operating system components through simulations.</p>
+            </div>
+
+            <div class="topic-nav">
+
+                <p class="nav-label">EXPERIMENTS</p>
+
+                <button class="topic-btn active"
+                        data-topic="system-calls">
+                    <span>01</span>
+                    System Calls
+                </button>
+
+                <button class="topic-btn"
+                        data-topic="main-memory">
+                    <span>02</span>
+                    Main Memory
+                </button>
+
+                <button class="topic-btn"
+                        data-topic="file-management">
+                    <span>03</span>
+                    File Management
+                </button>
+
+                <button class="topic-btn"
+                        data-topic="process-management">
+                    <span>04</span>
+                    Process Management
+                </button>
+
+                <button class="topic-btn"
+                        data-topic="secondary-storage">
+                    <span>05</span>
+                    Secondary Storage
+                </button>
+
+                <button class="topic-btn"
+                        data-topic="types-of-os">
+                    <span>06</span>
+                    Types of OS
+                </button>
+
+            </div>
+
+            <div class="sidebar-bottom">
+                <p>Learning by doing.</p>
+                <small>OS Simulator © 2026</small>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- PAGE INTRODUCTION -->
+            <section class="lab-intro">
+
+                <div>
+                    <span class="section-tag">INTERACTIVE LEARNING</span>
+
+                    <h1 id="topicTitle">
+                        System Calls
+                    </h1>
+
+                    <p id="topicSubtitle">
+                        Understand how applications communicate
+                        with the operating system.
+                    </p>
+                </div>
+
+                <div class="lab-status">
+                    <span class="status-dot"></span>
+                    Simulation Workspace
+                </div>
+
+            </section>
+
+
+            <!-- EXPERIMENT OVERVIEW -->
+            <section class="experiment-overview">
+
+                <div class="overview-header">
+                    <h2>Experiment Overview</h2>
+                    <span class="experiment-number">EXPERIMENT 01</span>
+                </div>
+
+                <p id="experimentDescription">
+                    System calls act as an interface between
+                    user applications and the operating system.
+                    Explore how a request travels from an
+                    application to the OS.
+                </p>
+
+                <div class="learning-objective">
+                    <strong>Learning Objective</strong>
+                    <p id="learningObjective">
+                        Understand the interaction between
+                        user programs and operating system services.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- SIMULATION WORKSPACE -->
+            <section class="simulation-area">
+
+                <div class="simulation-header">
+
+                    <div>
+                        <span class="section-tag">PRACTICAL EXPERIMENT</span>
+                        <h2>Simulation Workspace</h2>
+                        <p>
+                            Interact with the system and observe
+                            how it works.
+                        </p>
+                    </div>
+
+                    <button id="resetSimulation" class="reset-btn">
+                        ↻ Reset
+                    </button>
+
+                </div>
+
+
+                <!-- DYNAMIC SIMULATION CONTENT -->
+                <div id="simulationContent"
+                     class="simulation-content">
+
+                    <div class="simulation-placeholder">
+
+                        <div class="placeholder-icon">⚙</div>
+
+                        <h3>System Call Simulation</h3>
+
+                        <p>
+                            Select a system call and observe
+                            how the operating system processes
+                            your request.
+                        </p>
+
+                        <div class="simulation-controls">
+
+                            <button class="action-btn"
+                                    data-action="read">
+                                Read File
+                            </button>
+
+                            <button class="action-btn"
+                                    data-action="write">
+                                Write File
+                            </button>
+
+                            <button class="action-btn"
+                                    data-action="create">
+                                Create Process
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- OUTPUT SECTION -->
+            <section class="output-section">
+
+                <div class="output-header">
+                    <div>
+                        <span class="section-tag">LIVE FEEDBACK</span>
+                        <h2>Simulation Output</h2>
+                    </div>
+
+                    <span class="output-indicator">
+                        ● LIVE
+                    </span>
+                </div>
+
+                <div id="simulationOutput"
+                     class="output-console"
+                     aria-live="polite">
+
+                    <p class="console-welcome">
+                        <span>OS LAB &gt;</span>
+                        Welcome to the Interactive Lab.
+                    </p>
+
+                    <p>
+                        Select an experiment to begin.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- LEARNING RESULT -->
+            <section class="result-section">
+
+                <h2>What Did You Learn?</h2>
+
+                <div id="learningResult">
+                    <p>
+                        Run the simulation to understand
+                        the working of this OS component.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- BOTTOM NAVIGATION -->
+            <div class="bottom-navigation">
+
+                <a href="theory.html" class="back-link">
+                    ← Back to Theory
+                </a>
+
+                <a href="../../index.html" class="home-link">
+                    Return to Home →
+                </a>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="components.js"></script>
+    <script src="simulations.js"></script>
+
+</body>
+</html>

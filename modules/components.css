@@ -1,0 +1,822 @@
+
+/* =========================================
+   OS INSIGHT LAB - COMPONENTS CSS
+   Shared styles for Theory and Interactive Lab
+========================================= */
+
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #3157D5;
+    --primary-light: #EAF0FF;
+    --dark: #172033;
+    --text: #46516A;
+    --muted: #8791A5;
+    --background: #F5F7FC;
+    --white: #FFFFFF;
+    --border: #E5E9F2;
+    --success: #16A36A;
+    --console: #111827;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--background);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+
+/* 2. TOP NAVIGATION */
+
+.topbar {
+    height: 70px;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.top-links {
+    display: flex;
+    gap: 30px;
+}
+
+.top-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.top-links a:hover,
+.top-links a.active {
+    color: var(--primary);
+}
+
+
+/* 3. MAIN WORKSPACE */
+
+.workspace {
+    display: flex;
+    min-height: calc(100vh - 70px);
+}
+
+
+/* 4. SIDEBAR */
+
+.sidebar {
+    width: 270px;
+    min-width: 270px;
+    background: var(--white);
+    border-right: 1px solid var(--border);
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-heading {
+    padding: 0 10px 25px;
+    border-bottom: 1px solid var(--border);
+}
+
+.sidebar-heading span {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.sidebar-heading h2 {
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.sidebar-heading p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.topic-nav {
+    margin-top: 25px;
+}
+
+.nav-label {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    padding: 0 10px;
+    margin-bottom: 12px;
+}
+
+.topic-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 12px;
+    margin-bottom: 5px;
+    border: none;
+    background: transparent;
+    color: var(--text);
+    border-radius: 8px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.topic-btn span {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.topic-btn:hover {
+    background: var(--background);
+    color: var(--primary);
+}
+
+.topic-btn.active {
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+.topic-btn.active span {
+    color: var(--primary);
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    padding: 20px 10px 0;
+    border-top: 1px solid var(--border);
+}
+
+.sidebar-bottom p {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.sidebar-bottom small {
+    display: block;
+    margin-top: 6px;
+    font-size: 10px;
+    color: var(--muted);
+}
+
+
+/* 5. MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px 5%;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.lab-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.section-tag {
+    color: var(--primary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.lab-intro h1 {
+    font-size: 32px;
+    margin: 7px 0;
+}
+
+.lab-intro p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.lab-status {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    padding: 9px 15px;
+    font-size: 11px;
+    color: var(--text);
+    white-space: nowrap;
+}
+
+.status-dot {
+    display: inline-block;
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background: var(--success);
+    margin-right: 7px;
+}
+
+
+/* 6. EXPERIMENT OVERVIEW */
+
+.experiment-overview {
+    background: var(--white);
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.overview-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.overview-header h2 {
+    font-size: 18px;
+}
+
+.experiment-number {
+    color: var(--primary);
+    background: var(--primary-light);
+    font-size: 10px;
+    font-weight: 800;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+.experiment-overview > p {
+    color: var(--text);
+    font-size: 14px;
+    max-width: 850px;
+}
+
+.learning-objective {
+    margin-top: 20px;
+    padding: 15px;
+    background: #F6F8FF;
+    border-left: 3px solid var(--primary);
+    border-radius: 5px;
+}
+
+.learning-objective strong {
+    font-size: 13px;
+    color: var(--primary);
+}
+
+.learning-objective p {
+    font-size: 13px;
+    color: var(--text);
+    margin-top: 4px;
+}
+
+
+/* 7. SIMULATION AREA */
+
+.simulation-area {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.simulation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.simulation-header h2 {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+.simulation-header p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.reset-btn {
+    padding: 9px 16px;
+    border: 1px solid var(--border);
+    background: var(--white);
+    color: var(--text);
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.reset-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+
+/* 8. SIMULATION CONTENT */
+
+.simulation-content {
+    min-height: 320px;
+    padding: 25px;
+    background: #F8FAFF;
+    border: 1px dashed #CBD4E8;
+    border-radius: 10px;
+}
+
+.simulation-placeholder {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.placeholder-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--primary-light);
+    color: var(--primary);
+    border-radius: 15px;
+    font-size: 28px;
+}
+
+.simulation-placeholder h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.simulation-placeholder p {
+    max-width: 450px;
+    margin: 0 auto 22px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.simulation-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.action-btn {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 7px;
+    padding: 11px 18px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.action-btn:hover {
+    background: #2444B5;
+    transform: translateY(-2px);
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #91A9FF;
+    outline-offset: 3px;
+}
+
+
+/* 9. SIMULATION INPUTS */
+
+.simulation-content input,
+.simulation-content select,
+.simulation-content textarea {
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 13px;
+    background: var(--white);
+    color: var(--dark);
+    max-width: 100%;
+}
+
+.simulation-content label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.simulation-content input:focus,
+.simulation-content select:focus,
+.simulation-content textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+
+/* 10. OUTPUT SECTION */
+
+.output-section {
+    background: var(--white);
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.output-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.output-header h2 {
+    font-size: 19px;
+    margin-top: 5px;
+}
+
+.output-indicator {
+    font-size: 10px;
+    color: var(--success);
+    font-weight: 800;
+}
+
+.output-console {
+    min-height: 130px;
+    max-height: 350px;
+    overflow-y: auto;
+    background: var(--console);
+    border-radius: 8px;
+    padding: 20px;
+    color: #D1D5DB;
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    line-height: 2;
+    overflow-wrap: anywhere;
+}
+
+.output-console p {
+    margin-bottom: 4px;
+}
+
+.console-welcome span {
+    color: #67A5FF;
+    font-weight: bold;
+}
+
+
+/* 11. LEARNING RESULT */
+
+.result-section {
+    background: var(--primary-light);
+    border: 1px solid #D9E3FF;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.result-section h2 {
+    font-size: 18px;
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.result-section p {
+    font-size: 13px;
+    color: var(--text);
+}
+
+
+/* 12. BOTTOM NAVIGATION */
+
+.bottom-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+    border-top: 1px solid var(--border);
+}
+
+.bottom-navigation a {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.back-link {
+    color: var(--text);
+}
+
+.home-link {
+    color: var(--primary);
+}
+
+.bottom-navigation a:hover {
+    text-decoration: underline;
+}
+
+
+/* 13. THEORY PAGE SUPPORT */
+
+.theory-container {
+    background: var(--white);
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.theory-container h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.theory-container p,
+.theory-container li {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.theory-container ul {
+    padding-left: 22px;
+}
+
+
+/* 14. GENERAL SIMULATION COMPONENTS */
+
+.simulation-card {
+    background: var(--white);
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.simulation-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.simulation-step {
+    padding: 15px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.simulation-step.active {
+    border: 2px solid var(--primary);
+    background: var(--primary-light);
+}
+
+.simulation-step.completed {
+    border-color: var(--success);
+    background: #EDFAF4;
+}
+
+.simulation-arrow {
+    color: var(--primary);
+    font-size: 20px;
+    text-align: center;
+}
+
+.simulation-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    font-size: 13px;
+}
+
+.simulation-table th,
+.simulation-table td {
+    border: 1px solid var(--border);
+    padding: 10px;
+    text-align: center;
+}
+
+.simulation-table th {
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+
+/* 15. SECONDARY STORAGE MANAGEMENT */
+
+.storage-legend {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 18px 0;
+    font-size: 12px;
+    color: var(--text);
+}
+
+.storage-legend span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.storage-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+.storage-dot.occupied {
+    background: var(--primary);
+}
+
+.storage-dot.free {
+    background: #DCE2ED;
+}
+
+.storage-blocks {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.storage-block {
+    min-height: 85px;
+    padding: 12px 5px;
+    background: #E9EDF5;
+    border: 1px solid #D5DCE9;
+    border-radius: 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    overflow-wrap: anywhere;
+}
+
+.storage-block.occupied {
+    background: var(--primary-light);
+    border: 1px solid var(--primary);
+    color: var(--primary);
+}
+
+.storage-block strong {
+    font-size: 12px;
+}
+
+.storage-block small {
+    font-size: 10px;
+}
+
+
+/* 16. RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 220px;
+        min-width: 220px;
+    }
+
+    .main-content {
+        padding: 25px 3%;
+    }
+
+    .lab-intro h1 {
+        font-size: 27px;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .topbar {
+        height: auto;
+        padding: 15px 4%;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .top-links {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .top-links a {
+        font-size: 12px;
+    }
+
+    .workspace {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        padding: 15px;
+    }
+
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .topic-nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 5px;
+    }
+
+    .topic-btn {
+        margin: 0;
+        font-size: 11px;
+        padding: 10px 6px;
+    }
+
+    .main-content {
+        padding: 22px 15px;
+    }
+
+    .lab-intro {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .lab-intro h1 {
+        font-size: 25px;
+    }
+
+    .lab-status {
+        white-space: normal;
+    }
+
+    .simulation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experiment-overview,
+    .simulation-area,
+    .output-section {
+        padding: 17px;
+    }
+
+    .simulation-content {
+        padding: 15px;
+    }
+
+    .simulation-header {
+        align-items: flex-start;
+    }
+
+    .bottom-navigation {
+        flex-wrap: wrap;
+    }
+
+    .storage-blocks {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 7px;
+    }
+
+    .storage-block {
+        min-height: 75px;
+        padding: 8px 3px;
+    }
+
+}
